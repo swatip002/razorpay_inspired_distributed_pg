@@ -1,0 +1,5 @@
+com.inquizi.razorpay_project.common_lib.audit.SharedAuditAutoConfiguration
+com.inquizi.razorpay_project.common_lib.config.SharedKafkaAutoConfiguration
+com.inquizi.razorpay_project.common_lib.idempotency.SharedResilienceAutoConfiguration
+com.inquizi.razorpay_project.common_lib.exception.SharedExceptionAutoConfiguration
+com.inquizi.razorpay_project.common_lib.util.SharedSecurityAutoConfiguration
